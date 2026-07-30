@@ -11,9 +11,9 @@
     "@hint/utils-fs": "^1.0.3",
     "@hint/utils-network": "^1.0.4",
     "@hint/utils-types": "^1.0.1",
-    "ajv": "^6.12.2",
+    "ajv": "^6.14.0",
     "jsonc-parser": "^2.2.1",
-    "lodash": "^4.17.15"
+    "lodash": "^4.18.1"
   },
   "description": "utils for JSON",
   "devDependencies": {
